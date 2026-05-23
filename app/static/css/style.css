@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* NAVBAR */
+
+nav {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 25px;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav p {
+    margin: 5px 0;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* MAIN CONTENT */
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+
+/* CHAT BOX */
+
+#messages {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    height: 400px;
+
+    overflow-y: auto;
+
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+
+/* INDIVIDUAL MESSAGE */
+
+.message {
+    background-color: #e2e8f0;
+
+    padding: 10px;
+    border-radius: 8px;
+
+    margin-bottom: 10px;
+}
+
+
+/* MESSAGE INPUT AREA */
+
+.chat-input-container {
+    display: flex;
+    gap: 10px;
+}
+
+#message-input {
+    flex: 1;
+
+    padding: 12px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* FORMS */
+
+form {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    border: 1px solid #ddd;
+}
+
+input {
+    padding: 12px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+}

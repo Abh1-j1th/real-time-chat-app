@@ -1,0 +1,9 @@
+User1
+email: abhijithchandran3000@gmail.com
+uid : abhijith
+pass : 1234
+
+User2
+email: user@gmail.com
+uid: user
+pass: 1234
