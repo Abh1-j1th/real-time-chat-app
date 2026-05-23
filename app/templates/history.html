@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Broadcast History</h1>
+
+{% for message in messages %}
+
+    <div class="message">
+
+        <strong>
+            {{ message.sender.username }}  <!--Works because of SQLAlchemy relationship: backref="sender" power of relational ORM-->
+        </strong>
+
+        <small>
+            {{ message.timestamp.strftime("%Y-%m-%d %H:%M") }}
+        </small>
+
+        <p>
+            {{ message.content }}
+        </p>
+
+        <hr>
+
+    </div>
+
+{% endfor %}
+
+{% endblock %}
